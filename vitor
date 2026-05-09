@@ -1,0 +1,18 @@
+
+# Clonar o repositório
+git clone https://github.com/SEU-USUARIO/pokemart-site.git
+
+# Entrar na pasta do projeto
+cd pokemart-site
+
+# Criar o arquivo HTML
+echo "<!DOCTYPE html><html><head><title>Pokémart</title></head><body><h1>ALURA - Mergulhe em Tecnologia!</h1></body></html>" > index.html
+
+# Adicionar arquivo ao Git
+git add index.html
+
+# Fazer commit
+git commit -m "Adicionar arquivo index.html inicial"
+
+# Enviar para o GitHub
+git push origin main
